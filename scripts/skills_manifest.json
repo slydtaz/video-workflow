@@ -1,0 +1,244 @@
+{
+ "_comment": "External skill packages installed via `npx skills add`. Generated from ~/.agents/.skill-lock.json on 2026-12-26. Core skills (video-workflow, ffmpeg-skill etc.) may be local custom and are not reinstalled from here.",
+ "repos": {
+  "RobLe3/cc-blender-skill": [
+   "animation-quality-gate",
+   "atlas-uv-fitting",
+   "blender-animation",
+   "blender-cameras",
+   "blender-export",
+   "blender-lighting",
+   "blender-materials",
+   "blender-modeling",
+   "blender-pro-workflow",
+   "blender-rendering",
+   "blender-skill-harmonizer",
+   "blender-uv-texturing",
+   "closed-surface-uv-coverage",
+   "contour-to-mesh",
+   "fit-repair-optimizer",
+   "landmark-fit-repair",
+   "mascot-logo-reconstruction",
+   "multiview-constraint-solver",
+   "multiview-fit-loop",
+   "orbital-hud-motion",
+   "orthographic-registration",
+   "quality-refinement-autoloop",
+   "reference-analysis-validator",
+   "reference-look-calibration",
+   "reference-to-3d",
+   "source-part-segmentation",
+   "text-to-blender",
+   "texture-driven-mesh-fitting",
+   "texture-state-animation",
+   "wireframe-to-3d"
+  ],
+  "CloudAI-X/threejs-skills": [
+   "threejs-animation",
+   "threejs-asset-pipeline",
+   "threejs-audio",
+   "threejs-exporters",
+   "threejs-fundamentals",
+   "threejs-geometry",
+   "threejs-interaction",
+   "threejs-labels",
+   "threejs-lighting",
+   "threejs-loaders",
+   "threejs-materials",
+   "threejs-performance",
+   "threejs-physics",
+   "threejs-postprocessing",
+   "threejs-react-three-fiber",
+   "threejs-shaders",
+   "threejs-textures",
+   "threejs-webxr"
+  ],
+  "charlie947/motion-graphics-skills": [
+   "animated-chart",
+   "apple-launch-film",
+   "brand-intake",
+   "launch-video",
+   "loop-cover",
+   "milestone-reveal",
+   "model-showdown",
+   "motion-brief-writer",
+   "motion-effects",
+   "motion-prompt-writer",
+   "newsletter-promo",
+   "reel-export",
+   "reference-to-motion",
+   "title-sequence-3d",
+   "vox-explainer"
+  ],
+  "remotion-dev/skills": [
+   "remotion-best-practices",
+   "remotion-captions",
+   "remotion-create",
+   "remotion-docs",
+   "remotion-elements",
+   "remotion-interactivity",
+   "remotion-license",
+   "remotion-maps",
+   "remotion-markup",
+   "remotion-multimedia",
+   "remotion-render",
+   "remotion-saas",
+   "remotion-studio",
+   "remotion-upgrade"
+  ],
+  "Jakeschincariol/youtube-agent-skill": [
+   "yt-audit",
+   "yt-comment",
+   "yt-edit",
+   "yt-package",
+   "yt-plan",
+   "yt-retention",
+   "yt-script",
+   "yt-seo",
+   "yt-shorts",
+   "yt-viral"
+  ],
+  "iart-ai/motion-design-skills": [
+   "after-effects",
+   "animation-principles",
+   "beat-sync-editing",
+   "color-motion",
+   "logo-animation",
+   "motion-art-direction",
+   "motion-background",
+   "remotion-video",
+   "shot-composition"
+  ],
+  "affaan-m/ECC": [
+   "blender-motion-state-inspection",
+   "manim-video",
+   "remotion-video-creation",
+   "token-budget-advisor",
+   "video-editing"
+  ],
+  "elevenlabs/skills": [
+   "dubbing",
+   "music",
+   "sound-effects",
+   "speech-to-text",
+   "text-to-speech"
+  ],
+  "heygen-com/hyperframes": [
+   "hyperframes",
+   "hyperframes-cli",
+   "hyperframes-registry",
+   "media-use",
+   "reverse-any-video"
+  ],
+  "github/awesome-copilot": [
+   "documentation-writer",
+   "git-commit",
+   "github-actions-efficiency"
+  ],
+  "OpenMontageInc/OpenMontage": [
+   "character-animation-qa",
+   "svg-character-animation"
+  ],
+  "adithya-s-k/manim_skill": [
+   "manim-composer",
+   "manimce-best-practices"
+  ],
+  "cline/skills": [
+   "playground",
+   "review-team"
+  ],
+  "emilkowalski/skills": [
+   "improve-animations",
+   "review-animations"
+  ],
+  "langchain-ai/langchain-skills": [
+   "deep-agents-memory",
+   "langchain-build-agent"
+  ],
+  "mattpocock/skills": [
+   "code-review",
+   "grill-me"
+  ],
+  "DietrichGebert/ponytail": [
+   "ponytail"
+  ],
+  "EL4CTEO/blender-skills": [
+   "blender-core"
+  ],
+  "EmersonBraun/skills": [
+   "improve-codebase-architecture"
+  ],
+  "JimLiu/baoyu-skills": [
+   "baoyu-youtube-transcript"
+  ],
+  "JuliusBrussee/caveman": [
+   "caveman"
+  ],
+  "Liamrjohnston/remotion-motion-graphics-skill": [
+   "motion-graphics"
+  ],
+  "addyosmani/agent-skills": [
+   "api-and-interface-design"
+  ],
+  "addyosmani/web-quality-skills": [
+   "accessibility"
+  ],
+  "agentara/skills": [
+   "video-character-design"
+  ],
+  "cursor/plugins": [
+   "unslop"
+  ],
+  "dylantarre/animation-principles": [
+   "video-motion-graphics"
+  ],
+  "gamedev-skills/awesome-gamedev-agent-skills": [
+   "shader-programming"
+  ],
+  "google/skills": [
+   "migrate-to-rust"
+  ],
+  "hoodini/ai-agents-skills": [
+   "honest-agent"
+  ],
+  "iart-ai/explainer-video-skills": [
+   "explainer-video"
+  ],
+  "iart-ai/kinetic-typography-skills": [
+   "kinetic-typography"
+  ],
+  "kajisho5/ffmpeg-skill": [
+   "ffmpeg-skill"
+  ],
+  "majinmagros/magros.ai-skills": [
+   "impeccable-design"
+  ],
+  "mohitagw15856/pm-claude-skills": [
+   "last-30-days-research"
+  ],
+  "obra/superpowers": [
+   "brainstorming"
+  ],
+  "openai/skills": [
+   "gh-fix-ci"
+  ],
+  "supabase/agent-skills": [
+   "supabase"
+  ],
+  "trailofbits/skills": [
+   "agentic-actions-auditor"
+  ],
+  "vercel-labs/agent-browser": [
+   "agent-browser"
+  ],
+  "vercel-labs/skills": [
+   "find-skills"
+  ],
+  "warpdotdev/common-skills": [
+   "resolve-merge-conflicts"
+  ],
+  "zenstory-ai/drama-skills": [
+   "short-drama-storyboard"
+  ]
+ }
+}
